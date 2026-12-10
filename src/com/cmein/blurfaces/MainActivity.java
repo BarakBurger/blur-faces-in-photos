@@ -454,11 +454,26 @@ public class MainActivity extends Activity implements EditorView.Listener {
         if (resultCode != RESULT_OK || data == null) {
             return;
         }
-        if (requestCode == REQUEST_PICK && data.getData() != null) {
-            loadPhoto(data.getData());
+        if (requestCode == REQUEST_PICK) {
+            Uri photo = firstPhotoIn(data);
+            if (photo != null) {
+                loadPhoto(photo);
+            }
         } else if (requestCode == REQUEST_SAVE_COPY && data.getData() != null) {
             writeCopyTo(data.getData());
         }
+    }
+
+    /**
+     * One photo was asked for, but a picker is free to answer with a clip of one
+     * item instead of a plain data URI, and some do. Take whichever arrived.
+     */
+    private Uri firstPhotoIn(Intent data) {
+        if (data.getData() != null) {
+            return data.getData();
+        }
+        ClipData clip = data.getClipData();
+        return clip != null && clip.getItemCount() > 0 ? clip.getItemAt(0).getUri() : null;
     }
 
     private void loadPhoto(final Uri uri) {
