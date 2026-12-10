@@ -1,0 +1,16 @@
+<!-- A photo card with a face under a mosaic. Everything sits inside the central
+     72x72 of the 108x108 canvas, so no launcher mask crops it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M34,31L74,31A7,7 0 0,1 81,38L81,70A7,7 0 0,1 74,77L34,77A7,7 0 0,1 27,70L27,38A7,7 0 0,1 34,31z" />
+    <path android:fillColor="#FF27497B"
+        android:pathData="M38,77C38,63 45,58 54,58C63,58 70,63 70,77z" />
+    <path android:fillColor="#FF27497B"
+        android:pathData="M54,40a10,10 0 1,0 0,20a10,10 0 1,0 0,-20z" />
+    <path android:fillColor="#FF0B6B45" android:pathData="M43,39h10v10h-10z" />
+    <path android:fillColor="#FF4ADE9E" android:pathData="M54,39h10v10h-10z" />
+    <path android:fillColor="#FF16A370" android:pathData="M43,50h10v10h-10z" />
+    <path android:fillColor="#FF0E7C52" android:pathData="M54,50h10v10h-10z" />
+</vector>

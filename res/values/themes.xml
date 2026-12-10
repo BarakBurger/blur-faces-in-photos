@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light. The colours live in Design.java; these are only the window and the
+     bars, which have to be set before any view exists. -->
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF4F6F9</item>
+        <item name="android:colorAccent">#FF1E3A5F</item>
+        <item name="android:textColorPrimary">#FF0F172A</item>
+        <item name="android:textColorSecondary">#FF4C5A6E</item>
+        <item name="android:statusBarColor">#FFF4F6F9</item>
+        <item name="android:navigationBarColor">#FFF4F6F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
