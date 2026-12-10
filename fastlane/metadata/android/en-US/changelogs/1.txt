@@ -1,0 +1,1 @@
+First release. Drag over a face, a name or a number, and save a copy with those pixels really gone.

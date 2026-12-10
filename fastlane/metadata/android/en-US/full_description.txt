@@ -1,0 +1,23 @@
+Drag over the part of a photo you want hidden, and it is blurred or pixelated into the image itself.
+
+A face, a name, a house number, a bank balance, a license plate. Place as many areas as you need, move and resize them, switch each one between blur and pixelate, set the strength, undo if you go wrong.
+
+THE HIDDEN PART IS REALLY GONE
+
+The copy you save is a new flat JPEG. The hidden pixels are not in it. This is not an overlay that someone can peel off, and the original's location and camera data do not survive into the copy either.
+
+WHAT IT ASKS FOR
+
+Nothing. No runtime permissions, and no internet permission at all, so the app is incapable of sending your photo anywhere. The system photo picker hands over only the image you chose.
+
+No account, no ads, no analytics.
+
+WHAT IT WILL NOT DO
+
+It does not find faces for you. You drag over what you want hidden, which always works and never guesses wrong.
+
+It does not edit the original. You get a copy.
+
+OPEN SOURCE
+
+MIT licensed. The source is on GitHub, including the script that proves the blur is in the saved pixels.
